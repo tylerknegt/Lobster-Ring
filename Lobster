@@ -1,0 +1,12 @@
+⏱️ Time: 0.0s
+🦞 In ring: 0
+🚪 Escaped: 0
+🪨 Rocks: 0
+Restart
+🔈 Play Fiddle
+
+
+Goal: Keep the lobsters inside the rock circle as long as you can.
+How to play: Click near the rim to place or remove a rock segment. Lobsters seek gaps to escape—plug them fast!
+Theme: Atlantic coast night—lighthouse, buoys, rope, and a looping fiddle jig for vibes.
+Tip: First click will also enable audio (browser policy).
